@@ -24,7 +24,16 @@ is reproduced exactly with `LegacyResampleBox=True`.
 Bugs of older versions that can matter for existing results, and their effect on the printed figures of
 the Stone Skipping paper ([arXiv:2602.11512](https://arxiv.org/abs/2602.11512)), are documented in
 [docs/known_issues_and_errata.md](docs/known_issues_and_errata.md). Figure numbers in this file are the
-printed figure numbers of the paper (13 figures).
+printed figure numbers of arXiv:2602.11512v1-v4 (13 figures).
+
+## [Unreleased]
+
+### Changed
+
+- **R14** Journal reference of the paper. The Stone Skipping paper is in press in Physical Review D
+  ([doi:10.1103/wj53-d51p](https://doi.org/10.1103/wj53-d51p)). README, `CITATION.cff`, `.zenodo.json` and the errata
+  page give the journal DOI next to arXiv:2602.11512, and say how the figure numbers used here
+  (arXiv v1-v4, 13 figures) map to the journal version (10 figures). No code change.
 
 ## [30.50] - 2026-10-18 - SK maintenance release
 
